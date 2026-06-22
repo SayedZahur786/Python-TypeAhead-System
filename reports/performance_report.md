@@ -1,14 +1,14 @@
 # Performance Report
 
-Generated: 2026-06-21T21:46:26.804357+00:00
+Generated: 2026-06-22T04:43:06.729003+00:00
 
 ## Latency
 
 | Metric | Value (ms) |
 |--------|------------|
-| Average | 10.17 |
-| P50 | 2.75 |
-| P95 | 69.4 |
+| Average | 1.6 |
+| P50 | 1.15 |
+| P95 | 4.34 |
 | Total Requests | 200 |
 
 ## System Metrics
@@ -21,9 +21,9 @@ Generated: 2026-06-21T21:46:26.804357+00:00
 | db_reads | 23 |
 | db_writes | 10 |
 | request_count | 210 |
-| p50_latency_ms | 0.05 |
-| p95_latency_ms | 58.01 |
-| avg_latency_ms | 6.92 |
+| p50_latency_ms | 0.02 |
+| p95_latency_ms | 2.16 |
+| avg_latency_ms | 0.27 |
 | batch_buffer_size | 0 |
 | batch_total_flushes | 1 |
 | batch_total_writes | 10 |

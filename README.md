@@ -204,11 +204,17 @@ make performance             # Performance benchmarks
 
 ## Screenshots
 
-> Run `make run` and open http://localhost:5173 to see the search interface.
->
-> - Type "iphone" to see suggestions dropdown
-> - Use arrow keys to navigate suggestions
-> - Click Search or press Enter to submit
+Typeahead suggestions appear as you type (debounced), without needing to search first:
+
+![Search Typeahead — typing "iph" shows 10 suggestions sorted by popularity](image.png)
+
+To reproduce locally:
+
+```powershell
+.\start.ps1 run
+```
+
+Open http://localhost:5173, type `iph` or `iphone`, and use arrow keys to navigate suggestions.
 
 ## License
 
